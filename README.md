@@ -2,7 +2,7 @@
 
 I build apps, voice agents and automations, for my own products and for clients. Most of what's here started as a fix for something that annoyed me, and a few of those fixes turned into products other people use.
 
-[Website](https://serdarsalim.com) · [Blog](https://blog.serdarsalim.com) · [LinkedIn](https://www.linkedin.com/in/serdarsalim)
+[Website](https://serdarsalim.com) · [LinkedIn](https://www.linkedin.com/in/serdarsalim)
 
 ### Things I've built
 
@@ -26,7 +26,6 @@ Leave management for teams spread across countries. Requests, approvals, balance
 </td>
 <td width="50%" valign="top">
 <h4>Other projects</h4>
-<a href="https://github.com/serdarsalim/Multi-Tenant-Blog-CMS"><b>Blog CMS</b></a>: the self-hosted blog I write on, with a built-in editor and a publish API. <a href="https://blog.serdarsalim.com">See it live</a><br><br>
 <a href="https://github.com/serdarsalim/openport"><b>OpenPort</b></a>: free Mac app that starts, stops and watches all your local dev servers from one window.<br><br>
 <a href="https://github.com/serdarsalim/Apple-Voice-Memos-Transcriber"><b>Oh Memo</b></a>: search, export and summarize your Apple Voice Memos transcripts.<br><br>
 <a href="https://github.com/serdarsalim/shotname"><b>macOS Screenshot Namer</b></a>: screenshots that name themselves from the app and window you captured, instead of "Screenshot 2026-11-04 at 11.37.32 AM".
